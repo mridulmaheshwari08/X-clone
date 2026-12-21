@@ -5,6 +5,8 @@ require("dotenv").config();
 
 const authRoutes = require("./routes/authRoutes");
 const userRoutes = require("./routes/userRoutes");
+const postRoutes = require("./routes/postRoutes");
+app.use("/api/posts", postRoutes);
 app.use("/api/users", userRoutes);
 
 // Create an Express application
