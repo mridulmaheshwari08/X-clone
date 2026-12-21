@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">𝕏</div>
+
+            <nav class="navigation">
+                <a href="#" class="nav-item active">⌂ Home</a>
+                <a href="#" class="nav-item">⌕ Explore</a>
+                <a href="#" class="nav-item">♧ Notifications</a>
+                <a href="#" class="nav-item">✉ Messages</a>
+                <a href="#" class="nav-item">▣ Bookmarks</a>
+                <a href="#" class="nav-item">♙ Profile</a>
+            </nav>
+
+            <button class="post-button">Post</button>
+
+            <div class="sidebar-profile">
+                <div class="avatar">M</div>
+                <div>
+                    <strong id="currentUserName">loading....</strong>
+                    <p id="currentUsername">loading....</p>
+                </div>
+                <button id="logoutButton">Logout</button>
+            </div>
+
+        </aside>
+
+
+        <!-- MIDDLE FEED -->
+        <main class="feed">
+
+            <header class="feed-header">
+                <h2>Home</h2>
+
+                <div class="feed-tabs">
+                    <button class="tab active">For you</button>
+                    <button class="tab">Following</button>
+                </div>
+            </header>
+
+
+            <!-- POST COMPOSER -->
+            <section class="composer">
+
+                <div class="avatar">M</div>
+
+                <div class="composer-content">
+
+                    <textarea
+                        id="postInput"
+                        placeholder="What is happening?!"
+                        maxlength="280"
+                    ></textarea>
+
+                    <div class="composer-footer">
+
+                        <span>🌐 Everyone can reply</span>
+
+                            <div class="composer-controls">
+                            <span id="charCount">0 / 280</span>
+
+                            <button
+                                class="post-button"
+                                id="publishButton"
+                                disabled>
+                                Post
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- POSTS FEED -->
+            <section class="posts">
+
+                <article class="post" data-following="true">
+
+                    <div class="avatar">A</div>
+
+                    <div class="post-content">
+
+                        <div class="post-author">
+                            <strong>Alex Johnson</strong>
+                            <span>@alex · 2h</span>
+                        </div>
+
+                        <p>
+                            Just started learning full-stack development!
+                            Excited to build something amazing.
+                        </p>
+
+                        <div class="post-actions">
+                            <button>💬 12</button>
+                            <button>🔁 5</button>
+                            <button data-action="like">♡ 24</button>
+                            <button data-action="bookmark">▢</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="post" data-following="false">
+
+                    <div class="avatar">S</div>
+
+                    <div class="post-content">
+
+                        <div class="post-author">
+                            <strong>Sarah Williams</strong>
+                            <span>@sarah · 4h</span>
+                        </div>
+
+                        <p>
+                            Consistency is more important than motivation.
+                            Keep learning and keep building!
+                            #Programming #WebDevelopment
+                        </p>
+
+                        <div class="post-actions">
+                            <button>💬 8</button>
+                            <button>🔁 3</button>
+                            <button data-action="like">♡ 45</button>
+                            <button data-action="bookmark">▢</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="post" data-following="true">
+
+                    <div class="avatar">R</div>
+
+                    <div class="post-content">
+
+                        <div class="post-author">
+                            <strong>Rahul Sharma</strong>
+                            <span>@rahul · 6h</span>
+                        </div>
+
+                        <p>
+                            What is your favourite programming language?
+                            Let me know below!
+                        </p>
+
+                        <div class="post-actions">
+                            <button>💬 20</button>
+                            <button>🔁 7</button>
+                            <button data-action="like">♡ 67</button>
+                            <button data-action="bookmark">▢</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+        </main>
+
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="right-sidebar">
+
+            <div class="search-box">
+                <input type="text" placeholder="Search">
+            </div>
+
+
+            <section class="trending">
+
+                <h2>What's happening</h2>
+
+                <div class="trend">
+                    <span>Technology · Trending</span>
+                    <strong>#ArtificialIntelligence</strong>
+                    <span>12.5K posts</span>
+                </div>
+
+                <div class="trend">
+                    <span>Programming · Trending</span>
+                    <strong>#WebDevelopment</strong>
+                    <span>8.2K posts</span>
+                </div>
+
+                <div class="trend">
+                    <span>Technology · Trending</span>
+                    <strong>#MachineLearning</strong>
+                    <span>5.4K posts</span>
+                </div>
+
+            </section>
+
+
+            <section class="suggestions">
+
+                <h2>Who to follow</h2>
+
+                <div class="suggestion">
+                    <div class="avatar">P</div>
+
+                    <div>
+                        <strong>Priya</strong>
+                        <p>@priya_dev</p>
+                    </div>
+
+                    <button>Follow</button>
+                </div>
+
+                <div class="suggestion">
+                    <div class="avatar">K</div>
+
+                    <div>
+                        <strong>Karan</strong>
+                        <p>@karan_codes</p>
+                    </div>
+
+                    <button>Follow</button>
+                </div>
+
+            </section>
+
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script src="project.js"></script>
+
+</body>
+</html>

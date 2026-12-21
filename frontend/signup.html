@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | X Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <div class="auth-container">
+        <h1>𝕏</h1>
+        <h2>Create your account</h2>
+
+        <form id="signupForm">
+            <input type="text" id="name"
+                placeholder="Full name" required>
+
+            <input type="text" id="username"
+                placeholder="Username" required>
+
+            <input type="email" id="email"
+                placeholder="Email address" required>
+
+            <input type="password" id="password"
+                placeholder="Password (minimum 8 characters)"
+                minlength="8" required>
+
+            <button type="submit">Create account</button>
+        </form>
+
+        <p id="authMessage"></p>
+
+        <p>
+            Already have an account?
+            <a href="login.html">Log in</a>
+        </p>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
