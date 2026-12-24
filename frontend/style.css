@@ -515,3 +515,20 @@ body {
     margin-top: 15px;
     overflow-wrap: anywhere;
 }
+
+#logoutButton {
+    background-color: white;
+    color: #e0245e;
+    border: 1px solid #e0245e;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#logoutButton:hover {
+    background-color: #e0245e;
+    color: white;
+}
